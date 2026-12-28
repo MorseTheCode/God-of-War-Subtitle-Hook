@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Ese hacha... la reconozco de algo. ¿Qué dios eres? ¿Por qué me molestas?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(No vuelvas a molestarme, pequeño dios, hasta que tengas una lengua con la que hablarme.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Tú otra vez. ¿Has venido a sacrificar el hacha?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Sí... Pero antes había más de ti.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ahh. Esa pérdida lo entiendo. Primero, necesitan una esquirla de la punta del cincel sagrado. También deben aprender la runa negra... oculta en el templo de Tyr.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Volved con ambos. Aguarda un paso más. ¿Y Mimir? El chico me resulta familiar. ¿Lo conozco?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Ya veo. Por muy desagradable que suene, son bienvenidos a remar hasta mi estómago y encontrar lo que buscan.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Hueles a dios."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Da media vuelta. Ya."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(¡Este no es tu sitio!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Vosotros… terrible… error. Opresores… esclavizarán… a todos.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(¡Imposible!)"
+  }
+]

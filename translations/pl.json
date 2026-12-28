@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Ten topór… Skądś go znam. Którym jesteś bogiem? Czemu mnie niepokoisz?)"
+  },
+  {
+    "tag": "SERPENT::116120-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Nie niepokój mnie więcej, mały bożku, dopóki nie nauczysz się mówić moim językiem.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Znowu ty. Przyszedłeś złożyć topór w ofierze?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Tak… Ale kiedyś było was więcej.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ach. Znam ten ból. Najpierw potrzebują odłamka z czubka świętego dłuta. Muszą też poznać Czarną runę… ukrytą w świątyni Tyra.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Wróćcie, gdy zdobędziecie jedno i drugie. Czeka was kolejny krok. A ty, Mimirze… Ten chłopiec wydaje mi się znajomy. Czy ja go znam?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Rozumiem. Choć brzmi to nieprzyjemnie, mogą śmiało wpłynąć łodzią do mojego żołądka i znaleźć to, czego szukają.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Pachniesz jak bóg."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Zawróć. Natychmiast."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Nie ma tu dla ciebie miejsca!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Wy… straszny… błąd. Ciemięzcy… zniewolą… wszystkich.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Niemożliwe!)"
+  }
+]

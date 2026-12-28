@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Quell’ascia… L’ho già vista da qualche parte. Che dio sei? Perché mi disturbi?)"
+  },
+  {
+    "tag": "SERPENT::115600-125150",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Non disturbarmi più, piccolo dio, finché non saprai parlare la mia lingua.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Ancora tu. Sei venuto a sacrificare l’ascia?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Sì… Ma un tempo eravate di più.)"
+  },
+  {
+    "tag": "SNAKE::110345-118700",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ah. Conosco quel dolore. Prima serve loro una scheggia della punta dello scalpello sacro. Devono anche imparare la Runa nera… nascosta nel tempio di Týr.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Tornate con entrambe. Vi attende un altro passo. E Mimir… Quel ragazzo ha qualcosa di familiare. Lo conosco?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Capisco. Per quanto possa sembrare sgradevole, possono pure remare fino al mio stomaco e trovare ciò che cercano.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Hai l’odore di un dio."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Torna indietro. Ora."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Non appartieni a questo luogo!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Voi… grave… errore. Oppressori… ridurranno… tutti… in schiavitù.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Impossibile!)"
+  }
+]

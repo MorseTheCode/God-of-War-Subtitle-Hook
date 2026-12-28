@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(그 도끼… 어디선가 본 기억이 나는군. 넌 무슨 신이지? 왜 나를 귀찮게 하느냐?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(작은 신이여, 내 말을 할 줄 알게 될 때까지 다신 나를 귀찮게 하지 마라.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(또 너냐. 도끼를 제물로 바치러 왔느냐?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(그래… 하지만 전에는 너희가 더 많았는데.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(아, 그 고통은 나도 안다. 우선 신성한 끌 끝에서 떨어져 나온 조각이 필요하다. 티르의 신전에 숨겨진… 검은 룬도 익혀야 한다.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(둘 다 구하면 돌아오너라. 아직 할 일이 남았다. 그리고 미미르, 저 소년이 왠지 낯이 익구나. 내가 아는 아이냐?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(그렇군. 내키지 않겠지만 배를 저어 내 위장 속으로 들어가 원하는 걸 찾아도 좋다.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "신의 냄새가 나는군."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "돌아가라. 당장."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(여긴 네가 있을 곳이 아니다!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(너희… 중대한… 실수다. 압제자들이… 모두를… 노예로… 만들 것이다.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(말도 안 돼!)"
+  }
+]

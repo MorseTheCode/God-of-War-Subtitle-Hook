@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Die bijl… Ik herken hem ergens van. Welke god ben jij? Waarom stoor je me?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Val me niet meer lastig, kleine god, tot je mijn taal spreekt.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Jij weer. Kom je de bijl offeren?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Ja… Maar vroeger waren jullie met meer.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ah. Die pijn ken ik. Eerst hebben ze een splinter van de punt van de heilige beitel nodig. Ze moeten ook de zwarte rune leren… die in de tempel van Týr verborgen ligt.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Kom terug met beide. Dan wacht jullie de volgende stap. En Mimir? Die jongen komt me bekend voor. Ken ik hem?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Ik begrijp het. Hoe onaangenaam het ook klinkt, ze mogen gerust mijn maag in roeien en vinden wat ze zoeken.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Je ruikt als een god."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Ga terug. Nu."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Jij hoort hier niet thuis!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Jullie… grote… fout. Onderdrukkers… zullen… iedereen… tot slaaf maken.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Onmogelijk!)"
+  }
+]

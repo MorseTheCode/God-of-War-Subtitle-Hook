@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Cette hache... je la reconnais. Quel dieu es-tu ? Pourquoi me déranges-tu ?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Ne me dérange plus, petit dieu, jusqu'à ce que tu aies une langue pour me parler.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Encore toi. Es-tu venu sacrifier la hache ?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Oui... Mais il y avait plus de toi, avant.)"
+  },
+  {
+    "tag": "SNAKE::110345-118700",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ahh. Cette douleur, je la comprends. D'abord, ils ont besoin d'un éclat de la pointe du burin sacré. Ils doivent aussi apprendre la rune noire... secrètement gardée dans le temple de Týr.)"
+  },
+  {
+    "tag": "SNAKE::122638-130150",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Revenez avec les deux. Une autre étape vous attend. Et Mimir ? Ce garçon m'est familier. Est-ce que je le connais ?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Je vois. Aussi désagréable que cela puisse paraître, ils sont invités à ramer dans mon estomac pour trouver ce qu'ils cherchent.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Tu as l’odeur d’un dieu."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Fais demi-tour. Tout de suite."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Tu n’as rien à faire ici !)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Vous… grave… erreur. Oppresseurs… vont… tous… asservir.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Impossible !)"
+  }
+]

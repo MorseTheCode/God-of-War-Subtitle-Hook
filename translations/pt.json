@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Esse machado… Reconheço-o de algum lado. Que deus és tu? Porque me incomodas?)"
+  },
+  {
+    "tag": "SERPENT::115920-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Não voltes a incomodar-me, pequeno deus, até saberes falar a minha língua.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Tu outra vez. Vieste sacrificar o machado?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Sim… Mas antes eram mais.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ah. Conheço essa dor. Primeiro, precisam de uma lasca da ponta do cinzel sagrado. Também têm de aprender a Runa Negra… escondida no templo de Týr.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Voltem quando tiverem ambos. Há mais um passo a dar. E Mimir… Há algo de familiar no rapaz. Será que o conheço?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Estou a ver. Por mais desagradável que pareça, podem entrar de barco no meu estômago e encontrar o que procuram.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Cheiras a deus."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Volta para trás. Já."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Não pertences aqui!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Vocês… erro… grave. Os opressores… vão… escravizar… todos.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Impossível!)"
+  }
+]

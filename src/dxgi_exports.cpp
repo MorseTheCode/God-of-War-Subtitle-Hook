@@ -1,0 +1,4 @@
+#define DLL_PROXY_EXPORT_LISTING_FILE "dxgi_exports.inc"
+#define DLL_PROXY_TLS_CALLBACK_AUTOINIT
+#define DLL_PROXY_DECLARE_IMPLEMENTATION
+#include "DllProxy.h"

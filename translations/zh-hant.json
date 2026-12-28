@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(那把斧頭…我好像在哪裡見過。你是哪位神？為何要打擾我？)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(小神啊，等你學會我的語言再來跟我說話，別再打擾我了。)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(又是你。你是來獻祭那把斧頭的嗎？)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(沒錯…但你們以前人更多。)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(啊，我明白那種痛苦。他們得先取得神聖鑿子尖端的一小塊碎片，還得學會藏在提爾神殿裡的…黑色符文。)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(兩樣都到手後再回來吧。還有下一步在等著你們。對了，密米爾，那男孩看起來有點眼熟。我認識他嗎？)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(原來如此。雖然聽起來不太舒服，但他們儘管划船進我胃裡，去找他們要的東西吧。)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "你身上有神的氣味。"
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "回頭。立刻。"
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(你不屬於這裡！)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(你們…犯了…重大錯誤。壓迫者…會…奴役…所有人。)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(不可能！)"
+  }
+]

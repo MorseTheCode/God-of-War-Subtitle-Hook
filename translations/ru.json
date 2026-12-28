@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Этот топор… Я его где-то видел. Что ты за бог? Зачем тревожишь меня?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Не тревожь меня больше, маленький бог, пока не научишься говорить на моём языке.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Снова ты. Пришёл принести топор в жертву?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Да… Но раньше вас было больше.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(А, эта боль мне знакома. Сначала им нужен осколок с острия священного резца. Ещё им надо выучить Чёрную руну… спрятанную в храме Тюра.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Возвращайтесь, когда добудете и то и другое. Вас ждёт ещё один шаг. И вот что, Мимир… Мальчик кажется мне знакомым. Я его знаю?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Понятно. Как бы неприятно это ни звучало, пусть плывут на лодке ко мне в желудок и найдут то, что ищут.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "От тебя пахнет богом."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Поворачивай назад. Сейчас же."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Тебе здесь не место!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Вы… роковая… ошибка. Угнетатели… обратят… всех… в рабство.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Невозможно!)"
+  }
+]

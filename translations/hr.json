@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Ta sjekira… Odnekud mi je poznata. Koji si ti bog? Zašto me uznemiravaš?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Ne uznemiravaj me više, mali bože, dok ne naučiš govoriti mojim jezikom.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Opet ti. Došao si žrtvovati sjekiru?)"
+  },
+  {
+    "tag": "SNAKE::80050-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Da… Ali nekoć vas je bilo više.)"
+  },
+  {
+    "tag": "SNAKE::110410-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ah. Poznata mi je ta bol. Prvo im treba krhotina s vrha svetog dlijeta. Moraju naučiti i Crnu runu… skrivenu u Týrovu hramu.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Vratite se s oboje. Čeka vas još jedan korak. I, Mimire? Taj mi je dječak nekako poznat. Poznajem li ga?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Shvaćam. Koliko god to neugodno zvučalo, slobodno mogu zaveslati u moj želudac i pronaći što traže.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Mirišeš kao bog."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Vrati se. Odmah."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Ne pripadaš ovamo!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Vi… strašna… pogreška. Tlačitelji… će… sve… porobiti.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Nemoguće!)"
+  }
+]

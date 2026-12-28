@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(Diese Axt… Ich kenne sie irgendwoher. Welcher Gott bist du? Warum störst du mich?)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(Stör mich nicht wieder, kleiner Gott, bis du meine Sprache sprichst.)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(Du schon wieder. Bist du gekommen, um die Axt zu opfern?)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(Ja… Aber früher wart ihr mehr.)"
+  },
+  {
+    "tag": "SNAKE::110345-119142",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(Ah. Diesen Schmerz kenne ich. Zuerst brauchen sie einen Splitter von der Spitze des heiligen Meißels. Sie müssen auch die Schwarze Rune erlernen… die in Týrs Tempel verborgen ist.)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(Kehrt mit beidem zurück. Dann wartet der nächste Schritt. Und Mimir? Der Junge kommt mir irgendwie bekannt vor. Kenne ich ihn?)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(Verstehe. So unangenehm es auch klingt, sie dürfen gern in meinen Magen rudern und suchen, was sie brauchen.)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "Du riechst wie ein Gott."
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "Kehr um. Sofort."
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(Du gehörst nicht hierher!)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(Ihr… schwerer… Fehler. Unterdrücker… werden… alle… versklaven.)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(Unmöglich!)"
+  }
+]

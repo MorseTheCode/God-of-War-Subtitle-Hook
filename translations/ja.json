@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "SERPENT:CINE_WorldSnakeIntro_SFX_Stem:100460-108920",
+    "text": "Keh-naw-nooooo. Gooooo-thooooo seh-nooooo.\n(その斧… どこかで見覚えがある お前は何の神だ？ なぜ我を煩わせる？)"
+  },
+  {
+    "tag": "SERPENT::115600-126700",
+    "text": "Gooooo-thooooo-leeeeet, air-fooooo-thooooo.\n(小さき神よ 我と話せるようになるまで 二度と我を煩わせるな)"
+  },
+  {
+    "tag": "SNAKE:CINE_SerpentTranslate_SFX_Stem:59730-67500",
+    "text": "Ennnnndoooooooo. Thoooooo blooooooo toooooox...\n(またお前か その斧を捧げに来たのか？)"
+  },
+  {
+    "tag": "SNAKE::79986-86119",
+    "text": "Yaaaaw-ehhhhhhh-thaaaaa foooooh-raaaaah-thooooo.\n(ああ… だが以前はもっと大勢いたはずだ)"
+  },
+  {
+    "tag": "SNAKE::110345-118750",
+    "text": "Mooooon-veeeee-taaaaah. Thaaaaaw-toooool Teeeeer.\n(ああ その痛みはよく分かる まずは聖なるノミの先端のかけらが要る それとテュールの神殿に隠された… 黒のルーンを覚えねばならぬ)"
+  },
+  {
+    "tag": "SNAKE::122638-130610",
+    "text": "Baaaaaw-thooooor-thaaaaah... gooouul-dooooo...\n(両方を手に入れたら戻ってこい まだ先がある それとミーミルよ あの少年には見覚えがある 会ったことがあるのか？)"
+  },
+  {
+    "tag": "SNAKE:CINE_SnakeStatue_SFX_Stem:25420-36110",
+    "text": "Skeeeeel-yaaaaah. Pvooooo-meeeee-thooooor...\n(なるほど 気は進まぬだろうが 舟で我の胃に入り 探し物を見つけるがよい)"
+  },
+  {
+    "tag": "OGRE:vo_lvl_fthl01_s187_010_kra_stem:11800-14500",
+    "text": "神の匂いがする"
+  },
+  {
+    "tag": "OGRE::14600-16750",
+    "text": "引き返せ 今すぐにだ"
+  },
+  {
+    "tag": "TROLL:vo_lvl_pro_s065_010_trl_stem:90300-92900",
+    "text": "Þú tilheyra ekki hér!\n(ここはお前の居場所ではない！)"
+  },
+  {
+    "tag": "DARKELFKING:vo_glb_cbt_bntr_enddeath_edrk:0-6800",
+    "text": "(お前たち… 大きな… 間違いだ 圧制者どもが… 皆を… 奴隷にする…)"
+  },
+  {
+    "tag": "SNAKE:CINE_FinalFightIntro_SFX_Stem:14500-18100",
+    "text": "(あり得ぬ！)"
+  }
+]
